@@ -18,8 +18,15 @@ PICKS = [
 ALIKE = "x " * 40
 
 
-def loose(text):
-    return re.sub(r"[\s­]+", "", text).lower()
+def words(text):
+    """The words of a text as Omabook compares them: whole, capitals counting, punctuation not."""
+    return " " + " ".join(re.findall(r"[^\W_]+", text.replace("\u00ad", ""))) + " "
+
+
+def places(text, mark):
+    """In how many places of a text a mark's words and neighbours stand."""
+    needle = words(f"{mark['before']} {mark['text']} {mark['after']}")
+    return len(re.findall(f"(?={re.escape(needle)})", words(text)))
 
 
 def stored(bench, book, section):
@@ -38,8 +45,7 @@ def choosing(bench, step, book):
     whole = bench.omabook("text", book, "--section", 0).stdout
     for mark in marks:
         assert mark["text"] in whole and mark["tooltip"].strip() and len(mark["tooltip"]) <= 500, mark
-        needle = loose(mark["before"] + mark["text"] + mark["after"])
-        assert loose(whole).count(needle) == 1, mark
+        assert places(whole, mark) == 1, mark
     weight = [mark for mark in marks if mark["text"] == "ten pounds"][0]
     assert "fish" in weight["before"] and weight["tooltip"] == "about 4.5 kilograms", weight
     step("a section's measures are marked with neighbouring words that pick their own occurrence, never the money one")
@@ -49,11 +55,18 @@ def choosing(bench, step, book):
     found = bench.ok("marks", twins)
     assert [mark["before"].endswith("weighed") for mark in found] == [True], found
     alike = f"{ALIKE}ten pounds of sugar {ALIKE}\n{ALIKE}ten pounds {ALIKE}"
-    assert all(loose(alike).count(loose(m["before"] + m["text"] + m["after"])) == 1 for m in bench.ok("marks", alike))
+    assert all(places(alike, mark) == 1 for mark in bench.ok("marks", alike))
+    long = bench.ok("marks", f"{'abcdefghij' * 30} {'longer ' * 60}ten miles{' longer' * 60}")
+    assert all(len(one["before"]) <= 200 and len(one["after"]) <= 200 for one in long), long
+    assert all(word == "longer" for one in long for word in f"{one['before']} {one['after']}".split()), long
     twice = bench.ok("marks", "Ten miles.\nTen miles.")
     assert [(one["text"], one["before"], one["after"]) for one in twice] == [("Ten miles", "", ".")], twice
-    beyond = f"{'y ' * 30}ten pounds{' y' * 30}"
-    assert bench.ok("marks", f"The fish weighed {beyond}\nHe was fined {beyond}") == []
+    # The same words, twenty and more of them alike on either side, once a weight and once not (the full
+    # stop parts them, and Omabook compares words alone): neither can be picked, so neither is marked.
+    around = "y " * 30
+    unpickable = f"{around}he weighed ten pounds {around}\n{around}he weighed. ten pounds {around}"
+    assert bench.ok("measures", unpickable) == [["ten pounds", "about 4.5 kilograms"]]
+    assert bench.ok("marks", unpickable) == []
     step("words that stand elsewhere too, as no measure, are told apart or left unmarked")
 
 
