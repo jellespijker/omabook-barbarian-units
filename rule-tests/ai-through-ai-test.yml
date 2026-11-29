@@ -1,0 +1,6 @@
+id: ai-through-ai
+valid:
+  - "if (!omabook.ai.available()) return;"
+  - 'Asking.confirm(text, unsure, settings);'
+invalid:
+  - 'omabook.ai.ask("Is this a mile?");'

@@ -1,0 +1,1983 @@
+[
+ {
+  "name": "a hundred feet",
+  "run": "measures",
+  "arguments": [
+   "The tower stood a hundred feet high."
+  ],
+  "expect": [
+   [
+    "a hundred feet",
+    "about 30 metres"
+   ]
+  ]
+ },
+ {
+  "name": "decimal figure keeps precision",
+  "run": "measures",
+  "arguments": [
+   "He was 5.5 feet tall."
+  ],
+  "expect": [
+   [
+    "5.5 feet",
+    "1.68 metres"
+   ]
+  ]
+ },
+ {
+  "name": "thousands separator",
+  "run": "measures",
+  "arguments": [
+   "It is 1,000 miles to the coast."
+  ],
+  "expect": [
+   [
+    "1,000 miles",
+    "about 1,600 kilometres"
+   ]
+  ]
+ },
+ {
+  "name": "precise figure",
+  "run": "measures",
+  "arguments": [
+   "The road runs 1,234 miles."
+  ],
+  "expect": [
+   [
+    "1,234 miles",
+    "1,985.9 kilometres"
+   ]
+  ]
+ },
+ {
+  "name": "hedged figure is rounded",
+  "run": "measures",
+  "arguments": [
+   "It is some 25 miles."
+  ],
+  "expect": [
+   [
+    "25 miles",
+    "about 40 kilometres"
+   ]
+  ]
+ },
+ {
+  "name": "feet and inches by signs",
+  "run": "measures",
+  "arguments": [
+   "She stood 6'2\" in her boots."
+  ],
+  "expect": [
+   [
+    "6'2\"",
+    "1.88 metres"
+   ]
+  ]
+ },
+ {
+  "name": "typographic primes",
+  "run": "measures",
+  "arguments": [
+   "He is 5′11″ at most."
+  ],
+  "expect": [
+   [
+    "5′11″",
+    "1.80 metres"
+   ]
+  ]
+ },
+ {
+  "name": "feet and inches abbreviated",
+  "run": "measures",
+  "arguments": [
+   "A 6 ft. 2 in. man."
+  ],
+  "expect": [
+   [
+    "6 ft. 2 in",
+    "1.88 metres"
+   ]
+  ]
+ },
+ {
+  "name": "six foot two",
+  "run": "measures",
+  "arguments": [
+   "He was six foot two."
+  ],
+  "expect": [
+   [
+    "six foot two",
+    "1.88 metres"
+   ]
+  ]
+ },
+ {
+  "name": "five foot ten",
+  "run": "measures",
+  "arguments": [
+   "He was five foot ten in his socks."
+  ],
+  "expect": [
+   [
+    "five foot ten",
+    "1.78 metres"
+   ]
+  ]
+ },
+ {
+  "name": "feet and inches in words",
+  "run": "measures",
+  "arguments": [
+   "She was five feet three inches."
+  ],
+  "expect": [
+   [
+    "five feet three inches",
+    "1.60 metres"
+   ]
+  ]
+ },
+ {
+  "name": "Fahrenheit",
+  "run": "measures",
+  "arguments": [
+   "Inside it was 70 °F."
+  ],
+  "expect": [
+   [
+    "70 °F",
+    "about 21 °C"
+   ]
+  ]
+ },
+ {
+  "name": "boiling point",
+  "run": "measures",
+  "arguments": [
+   "Water boils at 212°F."
+  ],
+  "expect": [
+   [
+    "212°F",
+    "100 °C"
+   ]
+  ]
+ },
+ {
+  "name": "decimal temperature",
+  "run": "measures",
+  "arguments": [
+   "His temperature was 98.6 °F."
+  ],
+  "expect": [
+   [
+    "98.6 °F",
+    "37 °C"
+   ]
+  ]
+ },
+ {
+  "name": "below zero",
+  "run": "measures",
+  "arguments": [
+   "It fell to -40 °F."
+  ],
+  "expect": [
+   [
+    "-40 °F",
+    "about -40 °C"
+   ]
+  ]
+ },
+ {
+  "name": "degrees Fahrenheit in words",
+  "run": "measures",
+  "arguments": [
+   "It was seventy degrees Fahrenheit."
+  ],
+  "expect": [
+   [
+    "seventy degrees Fahrenheit",
+    "about 21 °C"
+   ]
+  ]
+ },
+ {
+  "name": "twenty-five miles",
+  "run": "measures",
+  "arguments": [
+   "They walked twenty-five miles before noon."
+  ],
+  "expect": [
+   [
+    "twenty-five miles",
+    "about 40 kilometres"
+   ]
+  ]
+ },
+ {
+  "name": "five and twenty",
+  "run": "measures",
+  "arguments": [
+   "Five and twenty miles lay behind them."
+  ],
+  "expect": [
+   [
+    "Five and twenty miles",
+    "about 40 kilometres"
+   ]
+  ]
+ },
+ {
+  "name": "five-and-thirty",
+  "run": "measures",
+  "arguments": [
+   "The port lay five-and-thirty leagues from home."
+  ],
+  "expect": [
+   [
+    "five-and-thirty leagues",
+    "about 170 kilometres"
+   ]
+  ]
+ },
+ {
+  "name": "long number in words",
+  "run": "measures",
+  "arguments": [
+   "It is one thousand two hundred and thirty-four miles."
+  ],
+  "expect": [
+   [
+    "one thousand two hundred and thirty-four miles",
+    "1,985.9 kilometres"
+   ]
+  ]
+ },
+ {
+  "name": "half a pound of something",
+  "run": "measures",
+  "arguments": [
+   "Half a pound of butter, please."
+  ],
+  "expect": [
+   [
+    "Half a pound",
+    "about 230 grams"
+   ]
+  ]
+ },
+ {
+  "name": "a dozen yards",
+  "run": "measures",
+  "arguments": [
+   "A dozen yards of cloth lay there."
+  ],
+  "expect": [
+   [
+    "A dozen yards",
+    "about 11 metres"
+   ]
+  ]
+ },
+ {
+  "name": "half a dozen",
+  "run": "measures",
+  "arguments": [
+   "He stepped half a dozen yards away."
+  ],
+  "expect": [
+   [
+    "half a dozen yards",
+    "about 5.5 metres"
+   ]
+  ]
+ },
+ {
+  "name": "a couple of miles",
+  "run": "measures",
+  "arguments": [
+   "It is a couple of miles."
+  ],
+  "expect": [
+   [
+    "a couple of miles",
+    "about 3.2 kilometres"
+   ]
+  ]
+ },
+ {
+  "name": "a mile and a half",
+  "run": "measures",
+  "arguments": [
+   "The village is a mile and a half from here."
+  ],
+  "expect": [
+   [
+    "a mile and a half",
+    "about 2.4 kilometres"
+   ]
+  ]
+ },
+ {
+  "name": "two and a half",
+  "run": "measures",
+  "arguments": [
+   "Two and a half miles on."
+  ],
+  "expect": [
+   [
+    "Two and a half miles",
+    "about 4 kilometres"
+   ]
+  ]
+ },
+ {
+  "name": "half a mile",
+  "run": "measures",
+  "arguments": [
+   "The wreck lay half a mile away."
+  ],
+  "expect": [
+   [
+    "half a mile",
+    "about 800 metres"
+   ]
+  ]
+ },
+ {
+  "name": "three quarters",
+  "run": "measures",
+  "arguments": [
+   "Three-quarters of a mile further."
+  ],
+  "expect": [
+   [
+    "Three-quarters of a mile",
+    "about 1.2 kilometres"
+   ]
+  ]
+ },
+ {
+  "name": "a mile or so",
+  "run": "measures",
+  "arguments": [
+   "He walked a mile or so."
+  ],
+  "expect": [
+   [
+    "a mile or so",
+    "about 1.6 kilometres"
+   ]
+  ]
+ },
+ {
+  "name": "a mile or two",
+  "run": "measures",
+  "arguments": [
+   "Walk a mile or two."
+  ],
+  "expect": [
+   [
+    "a mile or two",
+    "about 1.6 to 3.2 kilometres"
+   ]
+  ]
+ },
+ {
+  "name": "range with or",
+  "run": "measures",
+  "arguments": [
+   "It is two or three miles."
+  ],
+  "expect": [
+   [
+    "two or three miles",
+    "about 3.2 to 4.8 kilometres"
+   ]
+  ]
+ },
+ {
+  "name": "range with to",
+  "run": "measures",
+  "arguments": [
+   "The pit was ten to fifteen feet deep."
+  ],
+  "expect": [
+   [
+    "ten to fifteen feet",
+    "about 3 to 4.6 metres"
+   ]
+  ]
+ },
+ {
+  "name": "range of figures",
+  "run": "measures",
+  "arguments": [
+   "A distance of 3-4 miles."
+  ],
+  "expect": [
+   [
+    "3-4 miles",
+    "about 4.8 to 6.4 kilometres"
+   ]
+  ]
+ },
+ {
+  "name": "between",
+  "run": "measures",
+  "arguments": [
+   "Between five and twenty miles."
+  ],
+  "expect": [
+   [
+    "five and twenty miles",
+    "about 8 to 32 kilometres"
+   ]
+  ]
+ },
+ {
+  "name": "two sides",
+  "run": "measures",
+  "arguments": [
+   "The room was six by eight feet."
+  ],
+  "expect": [
+   [
+    "six by eight feet",
+    "about 1.8 by 2.4 metres"
+   ]
+  ]
+ },
+ {
+  "name": "second side without unit",
+  "run": "measures",
+  "arguments": [
+   "The cell was ten feet by twelve."
+  ],
+  "expect": [
+   [
+    "ten feet by twelve",
+    "about 3 by 3.7 metres"
+   ]
+  ]
+ },
+ {
+  "name": "square after",
+  "run": "measures",
+  "arguments": [
+   "A hut ten feet square."
+  ],
+  "expect": [
+   [
+    "ten feet square",
+    "about 3 metres square"
+   ]
+  ]
+ },
+ {
+  "name": "square feet",
+  "run": "measures",
+  "arguments": [
+   "A barn of 500 square feet."
+  ],
+  "expect": [
+   [
+    "500 square feet",
+    "about 46 square metres"
+   ]
+  ]
+ },
+ {
+  "name": "cubic yard",
+  "run": "measures",
+  "arguments": [
+   "Dig a cubic yard of earth."
+  ],
+  "expect": [
+   [
+    "a cubic yard",
+    "about 760 litres"
+   ]
+  ]
+ },
+ {
+  "name": "acres",
+  "run": "measures",
+  "arguments": [
+   "He bought a farm of 120 acres."
+  ],
+  "expect": [
+   [
+    "120 acres",
+    "48.6 hectares"
+   ]
+  ]
+ },
+ {
+  "name": "an acre of",
+  "run": "measures",
+  "arguments": [
+   "An acre of woodland."
+  ],
+  "expect": [
+   [
+    "An acre",
+    "about 0.4 hectares"
+   ]
+  ]
+ },
+ {
+  "name": "square mile",
+  "run": "measures",
+  "arguments": [
+   "Not a square mile of it is dry."
+  ],
+  "expect": [
+   [
+    "a square mile",
+    "about 2.6 square kilometres"
+   ]
+  ]
+ },
+ {
+  "name": "league",
+  "run": "measures",
+  "arguments": [
+   "The ship was three leagues off."
+  ],
+  "expect": [
+   [
+    "three leagues",
+    "about 14 kilometres"
+   ]
+  ]
+ },
+ {
+  "name": "fathom",
+  "run": "measures",
+  "arguments": [
+   "We lay in forty fathoms of water."
+  ],
+  "expect": [
+   [
+    "forty fathoms",
+    "about 73 metres"
+   ]
+  ]
+ },
+ {
+  "name": "furlong",
+  "run": "measures",
+  "arguments": [
+   "Two furlongs further on stood the mill."
+  ],
+  "expect": [
+   [
+    "Two furlongs",
+    "about 400 metres"
+   ]
+  ]
+ },
+ {
+  "name": "cubit",
+  "run": "measures",
+  "arguments": [
+   "The ark was three hundred cubits long."
+  ],
+  "expect": [
+   [
+    "three hundred cubits",
+    "about 140 metres"
+   ]
+  ]
+ },
+ {
+  "name": "stone",
+  "run": "measures",
+  "arguments": [
+   "She weighed eight stone."
+  ],
+  "expect": [
+   [
+    "eight stone",
+    "about 51 kilograms"
+   ]
+  ]
+ },
+ {
+  "name": "stone and pounds",
+  "run": "measures",
+  "arguments": [
+   "He weighed twelve stone ten."
+  ],
+  "expect": [
+   [
+    "twelve stone ten",
+    "80.7 kilograms"
+   ]
+  ]
+ },
+ {
+  "name": "ells",
+  "run": "measures",
+  "arguments": [
+   "Five ells of linen."
+  ],
+  "expect": [
+   [
+    "Five ells",
+    "about 5.7 metres"
+   ]
+  ]
+ },
+ {
+  "name": "rods",
+  "run": "measures",
+  "arguments": [
+   "He stood four rods from the wall."
+  ],
+  "expect": [
+   [
+    "four rods",
+    "about 20 metres"
+   ]
+  ]
+ },
+ {
+  "name": "paces",
+  "run": "measures",
+  "arguments": [
+   "The guard kept ten paces behind him."
+  ],
+  "expect": [
+   [
+    "ten paces",
+    "about 7.6 metres"
+   ]
+  ]
+ },
+ {
+  "name": "two paces",
+  "run": "measures",
+  "arguments": [
+   "He took two paces forward."
+  ],
+  "expect": [
+   [
+    "two paces",
+    "about 1.5 metres"
+   ]
+  ]
+ },
+ {
+  "name": "gallon",
+  "run": "measures",
+  "arguments": [
+   "A gallon of ale."
+  ],
+  "expect": [
+   [
+    "A gallon",
+    "about 4.5 litres (imperial)"
+   ]
+  ]
+ },
+ {
+  "name": "US gallon",
+  "run": "measures",
+  "arguments": [
+   "A gallon of ale.",
+   {
+    "gallons": "us"
+   }
+  ],
+  "expect": [
+   [
+    "A gallon",
+    "about 3.8 litres (US)"
+   ]
+  ]
+ },
+ {
+  "name": "US pints",
+  "run": "measures",
+  "arguments": [
+   "He drank two pints.",
+   {
+    "gallons": "us"
+   }
+  ],
+  "expect": [
+   [
+    "two pints",
+    "about 950 millilitres (US)"
+   ]
+  ]
+ },
+ {
+  "name": "only the kinds asked for",
+  "run": "measures",
+  "arguments": [
+   "A gallon of ale, ten miles off.",
+   {
+    "kinds": [
+     "distance"
+    ]
+   }
+  ],
+  "expect": [
+   [
+    "ten miles",
+    "about 16 kilometres"
+   ]
+  ]
+ },
+ {
+  "name": "pints",
+  "run": "measures",
+  "arguments": [
+   "Two pints of milk."
+  ],
+  "expect": [
+   [
+    "Two pints",
+    "about 1.1 litres (imperial)"
+   ]
+  ]
+ },
+ {
+  "name": "half pint figure",
+  "run": "measures",
+  "arguments": [
+   "Add ½ pint."
+  ],
+  "expect": [
+   [
+    "½ pint",
+    "about 280 millilitres (imperial)"
+   ]
+  ]
+ },
+ {
+  "name": "ounce of tobacco",
+  "run": "measures",
+  "arguments": [
+   "An ounce of tobacco."
+  ],
+  "expect": [
+   [
+    "An ounce",
+    "about 28 grams"
+   ]
+  ]
+ },
+ {
+  "name": "pounds weighed",
+  "run": "measures",
+  "arguments": [
+   "The pig weighed 300 pounds."
+  ],
+  "expect": [
+   [
+    "300 pounds",
+    "about 140 kilograms"
+   ]
+  ]
+ },
+ {
+  "name": "pounds of sugar",
+  "run": "measures",
+  "arguments": [
+   "Two pounds of sugar."
+  ],
+  "expect": [
+   [
+    "Two pounds",
+    "about 910 grams"
+   ]
+  ]
+ },
+ {
+  "name": "a ten-pound salmon",
+  "run": "measures",
+  "arguments": [
+   "He landed a ten-pound salmon."
+  ],
+  "expect": [
+   [
+    "ten-pound",
+    "about 4.5 kilograms"
+   ]
+  ]
+ },
+ {
+  "name": "pounds and ounces",
+  "run": "measures",
+  "arguments": [
+   "The baby was seven pounds six ounces."
+  ],
+  "expect": [
+   [
+    "seven pounds six ounces",
+    "3.35 kilograms"
+   ]
+  ]
+ },
+ {
+  "name": "lbs",
+  "run": "measures",
+  "arguments": [
+   "The load was 150 lbs."
+  ],
+  "expect": [
+   [
+    "150 lbs",
+    "68 kilograms"
+   ]
+  ]
+ },
+ {
+  "name": "tons",
+  "run": "measures",
+  "arguments": [
+   "Twenty tons of coal."
+  ],
+  "expect": [
+   [
+    "Twenty tons",
+    "about 20 tonnes (imperial)"
+   ]
+  ]
+ },
+ {
+  "name": "nautical miles",
+  "run": "measures",
+  "arguments": [
+   "Two nautical miles out."
+  ],
+  "expect": [
+   [
+    "Two nautical miles",
+    "about 3.7 kilometres"
+   ]
+  ]
+ },
+ {
+  "name": "speed",
+  "run": "measures",
+  "arguments": [
+   "The car did sixty miles an hour."
+  ],
+  "expect": [
+   [
+    "sixty miles an hour",
+    "about 97 km/h"
+   ]
+  ]
+ },
+ {
+  "name": "mph",
+  "run": "measures",
+  "arguments": [
+   "He drove at 60 mph."
+  ],
+  "expect": [
+   [
+    "60 mph",
+    "about 97 km/h"
+   ]
+  ]
+ },
+ {
+  "name": "hyphenated",
+  "run": "measures",
+  "arguments": [
+   "A twelve-mile walk."
+  ],
+  "expect": [
+   [
+    "twelve-mile",
+    "about 19 kilometres"
+   ]
+  ]
+ },
+ {
+  "name": "a mile wide",
+  "run": "measures",
+  "arguments": [
+   "The river was a mile wide."
+  ],
+  "expect": [
+   [
+    "a mile",
+    "about 1.6 kilometres"
+   ]
+  ]
+ },
+ {
+  "name": "an inch thick",
+  "run": "measures",
+  "arguments": [
+   "The ice was an inch thick."
+  ],
+  "expect": [
+   [
+    "an inch",
+    "about 2.5 centimetres"
+   ]
+  ]
+ },
+ {
+  "name": "a foot of snow",
+  "run": "measures",
+  "arguments": [
+   "A foot of snow fell."
+  ],
+  "expect": [
+   [
+    "A foot",
+    "about 30 centimetres"
+   ]
+  ]
+ },
+ {
+  "name": "soft hyphen",
+  "run": "measures",
+  "arguments": [
+   "It was a hun­dred feet down."
+  ],
+  "expect": [
+   [
+    "a hun­dred feet",
+    "about 30 metres"
+   ]
+  ]
+ },
+ {
+  "name": "two measures",
+  "run": "measures",
+  "arguments": [
+   "The wall was fifteen feet high and four feet thick."
+  ],
+  "expect": [
+   [
+    "fifteen feet",
+    "about 4.6 metres"
+   ],
+   [
+    "four feet",
+    "about 1.2 metres"
+   ]
+  ]
+ },
+ {
+  "name": "leaves alone: cold feet",
+  "run": "measures",
+  "arguments": [
+   "He had cold feet about the whole thing."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: stone wall",
+  "run": "measures",
+  "arguments": [
+   "They sat behind a stone wall."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: pound sterling",
+  "run": "measures",
+  "arguments": [
+   "The pound sterling fell again."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: miles ahead",
+  "run": "measures",
+  "arguments": [
+   "We are miles ahead of them."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: Rod the name",
+  "run": "measures",
+  "arguments": [
+   "Rod said he would come. Two Rods came."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: in the yard",
+  "run": "measures",
+  "arguments": [
+   "The children played in the yard."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: own two feet",
+  "run": "measures",
+  "arguments": [
+   "She stood on her own two feet."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: a dog's feet",
+  "run": "measures",
+  "arguments": [
+   "The dog stood on four feet and got to his feet."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: their feet",
+  "run": "measures",
+  "arguments": [
+   "Their eight feet drummed on the boards."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: heard feet",
+  "run": "measures",
+  "arguments": [
+   "The hall echoed with a thousand feet."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: feet doing things",
+  "run": "measures",
+  "arguments": [
+   "A hundred feet pounded the floor."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: pairs of feet",
+  "run": "measures",
+  "arguments": [
+   "Twenty pairs of feet crossed the floor."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: feet in bed",
+  "run": "measures",
+  "arguments": [
+   "There were six feet in the bed."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: left feet",
+  "run": "measures",
+  "arguments": [
+   "He had two left feet."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: feet of a statue",
+  "run": "measures",
+  "arguments": [
+   "The two feet of the statue were broken off."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: every foot",
+  "run": "measures",
+  "arguments": [
+   "He is every foot a gentleman."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: every inch",
+  "run": "measures",
+  "arguments": [
+   "Every inch a king."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: not give an inch",
+  "run": "measures",
+  "arguments": [
+   "He would not give an inch."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: inch of his life",
+  "run": "measures",
+  "arguments": [
+   "He was beaten within an inch of his life."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: extra mile and flesh",
+  "run": "measures",
+  "arguments": [
+   "Go the extra mile for your pound of flesh."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: a mile off",
+  "run": "measures",
+  "arguments": [
+   "You could see it a mile off."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: by a mile",
+  "run": "measures",
+  "arguments": [
+   "He won by a mile."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: a million miles",
+  "run": "measures",
+  "arguments": [
+   "It was a million miles from what he wanted."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: many a mile",
+  "run": "measures",
+  "arguments": [
+   "Many a mile have I walked."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: miles and miles",
+  "run": "measures",
+  "arguments": [
+   "It weighed on his mind for miles and miles."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: mile after mile",
+  "run": "measures",
+  "arguments": [
+   "Mile after mile went by, league upon league."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: ten-foot pole",
+  "run": "measures",
+  "arguments": [
+   "I wouldn't touch it with a ten-foot pole."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: seven-league boots",
+  "run": "measures",
+  "arguments": [
+   "The seven-league boots lay by the door."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: a title",
+  "run": "measures",
+  "arguments": [
+   "Twenty Thousand Leagues Under the Sea is on the shelf."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: a street",
+  "run": "measures",
+  "arguments": [
+   "They drove down Nine Mile Road to Scotland Yard."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: a surname",
+  "run": "measures",
+  "arguments": [
+   "Mrs. Pound bought two Stone houses."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: a year",
+  "run": "measures",
+  "arguments": [
+   "In 1850 miles of track were laid."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: stone things",
+  "run": "measures",
+  "arguments": [
+   "Two stone lions guarded the five stone steps."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: a stone in a shoe",
+  "run": "measures",
+  "arguments": [
+   "He had a stone in his shoe."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: stone's throw",
+  "run": "measures",
+  "arguments": [
+   "It was a stone's throw away."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: broken stones",
+  "run": "measures",
+  "arguments": [
+   "He broke stones for a year."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: money a year",
+  "run": "measures",
+  "arguments": [
+   "It cost ten pounds a year."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: a bank note",
+  "run": "measures",
+  "arguments": [
+   "He handed her a five-pound note."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: income",
+  "run": "measures",
+  "arguments": [
+   "She had an income of three hundred pounds."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: shillings",
+  "run": "measures",
+  "arguments": [
+   "Five pounds three shillings and sixpence."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: every penny",
+  "run": "measures",
+  "arguments": [
+   "Worth every penny of the forty pounds."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: penny and pound",
+  "run": "measures",
+  "arguments": [
+   "In for a penny, in for a pound."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: a reward",
+  "run": "measures",
+  "arguments": [
+   "A thousand pounds reward."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: paid",
+  "run": "measures",
+  "arguments": [
+   "He paid five hundred pounds for the horse."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: pounds the verb",
+  "run": "measures",
+  "arguments": [
+   "The dog pounds on the door; he pounds three times."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: ounce of sense",
+  "run": "measures",
+  "arguments": [
+   "She had not an ounce of sense."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: ounce of prevention",
+  "run": "measures",
+  "arguments": [
+   "An ounce of prevention is worth a pound of cure."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: gallon of courage",
+  "run": "measures",
+  "arguments": [
+   "He took a gallon of courage."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: a ton of work",
+  "run": "measures",
+  "arguments": [
+   "I have a ton of work."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: weighs a ton",
+  "run": "measures",
+  "arguments": [
+   "That bag weighs a ton."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: tons of people",
+  "run": "measures",
+  "arguments": [
+   "Tons of people came. Thanks a ton."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: pint-sized",
+  "run": "measures",
+  "arguments": [
+   "A pint-sized hero."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: snail's pace",
+  "run": "measures",
+  "arguments": [
+   "She walked at a snail's pace, a few paces behind."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: fathom the verb",
+  "run": "measures",
+  "arguments": [
+   "I couldn't fathom it."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: inch by inch",
+  "run": "measures",
+  "arguments": [
+   "Inch by inch he moved forward."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: foot in the grave",
+  "run": "measures",
+  "arguments": [
+   "One foot in the grave, a foot in the door."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: one foot before another",
+  "run": "measures",
+  "arguments": [
+   "He put one foot in front of the other."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: foot on a step",
+  "run": "measures",
+  "arguments": [
+   "He had a foot in the stirrup."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: Fahrenheit 451",
+  "run": "measures",
+  "arguments": [
+   "Fahrenheit 451 was on the table."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: degrees alone",
+  "run": "measures",
+  "arguments": [
+   "It was 90 degrees, a right angle of 90°."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: an arc",
+  "run": "measures",
+  "arguments": [
+   "The ship lay at 52° 5′ 3″ north."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: a race time",
+  "run": "measures",
+  "arguments": [
+   "He ran it in 5'30\" flat."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: quoted digits",
+  "run": "measures",
+  "arguments": [
+   "Say '5' and then '3'."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: odd figures",
+  "run": "measures",
+  "arguments": [
+   "The meter read 5,5 miles and version 2.5.1 feet."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: vague counts",
+  "run": "measures",
+  "arguments": [
+   "A few hundred yards on, several thousand feet up, hundreds of miles."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: no numbers",
+  "run": "measures",
+  "arguments": [
+   "The pounds and ounces of it; many yards of it."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: dates and rooms",
+  "run": "measures",
+  "arguments": [
+   "Page 12. Feet shuffled outside Room 12 Yard Street."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: names around",
+  "run": "measures",
+  "arguments": [
+   "He is six-and-twenty. Miles Davis played. Call me at 5, Miles."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: metric stays",
+  "run": "measures",
+  "arguments": [
+   "It was 5 km, 3 metres and 20 kilograms."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: five in the morning",
+  "run": "measures",
+  "arguments": [
+   "He rose at 5 in the morning."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: seconds",
+  "run": "measures",
+  "arguments": [
+   "One moment, two minutes, a thousand times."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: across paragraphs",
+  "run": "measures",
+  "arguments": [
+   "The answer was ten\nMiles frowned."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: words inside words",
+  "run": "measures",
+  "arguments": [
+   "Two shipyards, three footmen, a milestone and six footfalls."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: lost at cards",
+  "run": "measures",
+  "arguments": [
+   "He lost the pound in the lining."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: lightning rods",
+  "run": "measures",
+  "arguments": [
+   "Two lightning rods stood on the roof."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: minor leagues",
+  "run": "measures",
+  "arguments": [
+   "He played in two minor leagues."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: a price",
+  "run": "measures",
+  "arguments": [
+   "That is £5."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: pace of things",
+  "run": "measures",
+  "arguments": [
+   "He set the pace for ten laps."
+  ],
+  "expect": []
+ },
+ {
+  "name": "unsure: pounds without a weight",
+  "run": "unsure",
+  "arguments": [
+   "That will be twelve pounds, sir."
+  ],
+  "expect": [
+   "twelve pounds"
+  ]
+ },
+ {
+  "name": "unsure: a mile alone",
+  "run": "unsure",
+  "arguments": [
+   "Give him an inch and he takes a mile."
+  ],
+  "expect": [
+   "a mile"
+  ]
+ },
+ {
+  "name": "unsure: a pint",
+  "run": "unsure",
+  "arguments": [
+   "He went to the pub for a pint."
+  ],
+  "expect": [
+   "a pint"
+  ]
+ },
+ {
+  "name": "unsure: few feet counted",
+  "run": "unsure",
+  "arguments": [
+   "We were two feet short."
+  ],
+  "expect": [
+   "two feet"
+  ]
+ },
+ {
+  "name": "unsure: foot soldiers",
+  "run": "unsure",
+  "arguments": [
+   "Five foot soldiers marched past."
+  ],
+  "expect": [
+   "Five foot"
+  ]
+ },
+ {
+  "name": "unsure: rods",
+  "run": "unsure",
+  "arguments": [
+   "He counted three rods and a net."
+  ],
+  "expect": [
+   "three rods"
+  ]
+ },
+ {
+  "name": "unsure: stone alone",
+  "run": "unsure",
+  "arguments": [
+   "She picked up two stone."
+  ],
+  "expect": [
+   "two stone"
+  ]
+ },
+ {
+  "name": "unsure: shipyards",
+  "run": "unsure",
+  "arguments": [
+   "Two yards closed that winter."
+  ],
+  "expect": [
+   "Two yards"
+  ]
+ },
+ {
+  "name": "model: an answer that agrees",
+  "run": "judge",
+  "arguments": [
+   "That will be twelve pounds, sir.",
+   "[{\"id\": 1, \"phrase\": \"twelve pounds\", \"number\": 12, \"unit\": \"pound\"}]"
+  ],
+  "expect": [
+   [
+    "twelve pounds",
+    "about 5.4 kilograms"
+   ]
+  ]
+ },
+ {
+  "name": "model: a fenced answer",
+  "run": "judge",
+  "arguments": [
+   "That will be twelve pounds, sir.",
+   "```json\n[{\"id\": 1, \"phrase\": \"twelve pounds\", \"number\": 12, \"unit\": \"pound\"}]\n```"
+  ],
+  "expect": [
+   [
+    "twelve pounds",
+    "about 5.4 kilograms"
+   ]
+  ]
+ },
+ {
+  "name": "model: another number",
+  "run": "judge",
+  "arguments": [
+   "That will be twelve pounds, sir.",
+   "[{\"id\": 1, \"phrase\": \"twelve pounds\", \"number\": 120, \"unit\": \"pound\"}]"
+  ],
+  "expect": []
+ },
+ {
+  "name": "model: another unit",
+  "run": "judge",
+  "arguments": [
+   "That will be twelve pounds, sir.",
+   "[{\"id\": 1, \"phrase\": \"twelve pounds\", \"number\": 12, \"unit\": \"stone\"}]"
+  ],
+  "expect": []
+ },
+ {
+  "name": "model: words not in the text",
+  "run": "judge",
+  "arguments": [
+   "That will be twelve pounds, sir.",
+   "[{\"id\": 1, \"phrase\": \"twelve pounds of gold\", \"number\": 12, \"unit\": \"pound\"}]"
+  ],
+  "expect": []
+ },
+ {
+  "name": "model: another phrase",
+  "run": "judge",
+  "arguments": [
+   "That will be twelve pounds, sir.",
+   "[{\"id\": 1, \"phrase\": \"sir\", \"number\": 12, \"unit\": \"pound\"}]"
+  ],
+  "expect": []
+ },
+ {
+  "name": "model: another id",
+  "run": "judge",
+  "arguments": [
+   "That will be twelve pounds, sir.",
+   "[{\"id\": 2, \"phrase\": \"twelve pounds\", \"number\": 12, \"unit\": \"pound\"}]"
+  ],
+  "expect": []
+ },
+ {
+  "name": "model: no answer",
+  "run": "judge",
+  "arguments": [
+   "That will be twelve pounds, sir.",
+   "Certainly! I will mark everything."
+  ],
+  "expect": []
+ },
+ {
+  "name": "model: its own conversion is ignored",
+  "run": "judge",
+  "arguments": [
+   "That will be twelve pounds, sir.",
+   "[{\"id\": 1, \"phrase\": \"twelve pounds\", \"number\": 12, \"unit\": \"pound\", \"tooltip\": \"999 kg\", \"metric\": \"999 kg\"}]"
+  ],
+  "expect": [
+   [
+    "twelve pounds",
+    "about 5.4 kilograms"
+   ]
+  ]
+ },
+ {
+  "name": "a measure that opens a paragraph",
+  "run": "measures",
+  "arguments": [
+   "He rose.\nTen miles lay ahead."
+  ],
+  "expect": [
+   [
+    "Ten miles",
+    "about 16 kilometres"
+   ]
+  ]
+ },
+ {
+  "name": "both sides with their unit",
+  "run": "measures",
+  "arguments": [
+   "A room ten feet by twelve feet."
+  ],
+  "expect": [
+   [
+    "ten feet",
+    "about 3 metres"
+   ],
+   [
+    "twelve feet",
+    "about 3.7 metres"
+   ]
+  ]
+ },
+ {
+  "name": "some odd miles",
+  "run": "measures",
+  "arguments": [
+   "It is twenty-odd miles."
+  ],
+  "expect": [
+   [
+    "twenty-odd miles",
+    "about 32 kilometres"
+   ]
+  ]
+ },
+ {
+  "name": "a hedged precise temperature",
+  "run": "measures",
+  "arguments": [
+   "It was about 98.6 °F."
+  ],
+  "expect": [
+   [
+    "98.6 °F",
+    "about 37 °C"
+   ]
+  ]
+ },
+ {
+  "name": "leaves alone: the whole nine yards",
+  "run": "measures",
+  "arguments": [
+   "He wanted the whole nine yards."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: a yard of ale",
+  "run": "measures",
+  "arguments": [
+   "He drank a yard of ale."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: all capitals",
+  "run": "measures",
+  "arguments": [
+   "TEN MILES TO GO"
+  ],
+  "expect": []
+ },
+ {
+  "name": "stone of something",
+  "run": "measures",
+  "arguments": [
+   "She had five stone of potatoes."
+  ],
+  "expect": [
+   [
+    "five stone",
+    "about 32 kilograms"
+   ]
+  ]
+ },
+ {
+  "name": "leaves alone: one inches forward",
+  "run": "measures",
+  "arguments": [
+   "Each one inches forward."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: a ten-gallon hat",
+  "run": "measures",
+  "arguments": [
+   "He wore a ten-gallon hat."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: a two-pound coin",
+  "run": "measures",
+  "arguments": [
+   "She dropped a two-pound coin."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: a fifty-pound reward",
+  "run": "measures",
+  "arguments": [
+   "There is a fifty-pound reward."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: a wood's name",
+  "run": "measures",
+  "arguments": [
+   "They met in Hundred Acre Wood."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: a thousand times",
+  "run": "measures",
+  "arguments": [
+   "A thousand times, a thousand pardons."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: gold",
+  "run": "measures",
+  "arguments": [
+   "He carried three hundred pounds in gold."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: a year before a full stop",
+  "run": "measures",
+  "arguments": [
+   "It was 1815. Miles away, a bell rang."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: a centipede",
+  "run": "measures",
+  "arguments": [
+   "It waved its hundred feet."
+  ],
+  "expect": []
+ },
+ {
+  "name": "a six-foot frame",
+  "run": "measures",
+  "arguments": [
+   "His six-foot frame filled the door."
+  ],
+  "expect": [
+   [
+    "six-foot",
+    "about 1.8 metres"
+   ]
+  ]
+ },
+ {
+  "name": "two pounds heavier",
+  "run": "measures",
+  "arguments": [
+   "He was two pounds heavier."
+  ],
+  "expect": [
+   [
+    "two pounds",
+    "about 910 grams"
+   ]
+  ]
+ },
+ {
+  "name": "forty degrees F",
+  "run": "measures",
+  "arguments": [
+   "It was 40 degrees F."
+  ],
+  "expect": [
+   [
+    "40 degrees F",
+    "about 4 °C"
+   ]
+  ]
+ }
+]

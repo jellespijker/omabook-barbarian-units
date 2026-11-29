@@ -1,0 +1,5 @@
+id: marks-through-marking
+valid:
+  - "Marking.set(book, 0, marks);"
+invalid:
+  - "omabook.marks.set(book, 0, marks);"

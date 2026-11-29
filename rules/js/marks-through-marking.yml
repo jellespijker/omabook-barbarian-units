@@ -1,0 +1,11 @@
+id: marks-through-marking
+language: javascript
+severity: error
+message: Marks are set only through Marking (lib/marking.js), which a stand-in can replace; omabook.marks is Omabook 0.8.0's.
+ignores:
+  - lib/marking.js
+  - tests/**
+rule:
+  any:
+    - pattern: omabook.marks.$METHOD($$$ARGS)
+    - pattern: omabook.marks

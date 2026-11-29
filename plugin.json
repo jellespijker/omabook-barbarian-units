@@ -1,0 +1,8 @@
+{
+    "name": "Barbarian Units",
+    "version": "1.0",
+    "author": "",
+    "description": "Marks old and imperial measures in the book you are reading and shows them in metric in a tooltip. Needs Omabook 0.8.0.",
+    "omabook": "0.8.0",
+    "script": "main.js"
+}
