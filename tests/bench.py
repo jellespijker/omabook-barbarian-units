@@ -60,6 +60,11 @@ class Bench:
         """Whether the Omabook at hand is older than the plugin asks for."""
         return numbers(self.version) < numbers(self.manifest["omabook"])
 
+    @property
+    def marks(self):
+        """Whether the Omabook at hand has `omabook.marks`: a build before 0.8.0 is numbered already may."""
+        return '"omabook.marks.set"' in self.omabook("plugin", "api", "--json").stdout
+
     def lower(self):
         """Lets an older Omabook load the copy: finding and converting need nothing newer."""
         if self.older:

@@ -7,7 +7,8 @@
 
 Everything happens in a scratch folder: HOME and the XDG folders point into it, so no real settings,
 plugins or library are read or written. The plugin is copied into the scratch config's plugin folder; on
-an Omabook older than the copy asks for (0.8.0), the copy's plugin.json is lowered to it.
+an Omabook older than the copy asks for (0.8.0), the copy's plugin.json is lowered to it. Marking is
+checked against Omabook's own marks where it has them.
 """
 
 import json
@@ -73,10 +74,10 @@ def main():
     try:
         loading(bench, step)
         examples(bench, step)
-        if bench.older:
-            without_marks(bench, step)
-        else:
+        if bench.marks:
             marking.real(bench, step)
+        else:
+            without_marks(bench, step)
         bench.stand_in()
         marking.check(bench, step)
         model.check(bench, step)

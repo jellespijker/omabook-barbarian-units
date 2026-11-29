@@ -2,6 +2,7 @@
 `omabook.marks` is the stand-in (standin.js); `real` checks against Omabook's own, from 0.8.0.
 """
 
+import os
 import re
 
 PICKS = [
@@ -67,6 +68,8 @@ def choosing(bench, step, book):
     unpickable = f"{around}he weighed ten pounds {around}\n{around}he weighed. ten pounds {around}"
     assert bench.ok("measures", unpickable) == [["ten pounds", "about 4.5 kilograms"]]
     assert bench.ok("marks", unpickable) == []
+    thrice = bench.ok("marks", "Ten miles. Ten miles.\nTen miles.")
+    assert [(one["text"], one["before"], one["after"]) for one in thrice] == [("Ten miles", "", "")], thrice
     step("words that stand elsewhere too, as no measure, are told apart or left unmarked")
 
 
@@ -127,9 +130,52 @@ def check(bench, step):
     long(bench, step)
 
 
+# What a real chapter's markup does to a phrase: no-break spaces, tags inside it, a soft hyphen, signs,
+# a heading, a line broken, and the same words twice.
+MARKUP = [
+    "A Hundred Feet",
+    "The wall was ten\u00a0feet high and <em>twenty</em> yards long.",
+    "She was a hun\u00addred feet up 𝄞 and 5\u2032 11\u2033 tall, or 6'2\" at most.",
+    "\u201cIt is two or three miles,\u201d said he, \u201cand 70\u00a0\u00b0F in the shade.\u201d",
+    "The room, six by eight feet, held half a pound of butter and a twelve-mile map.",
+    "Ten miles. Ten miles.<br/>Ten miles.",
+    "He paid ten pounds. Later the fish, ten pounds in weight, was landed.",
+]
+
+
+def listed(bench, book, section):
+    return bench.ok("realMarks", book, section)
+
+
 def real(bench, step):
     """Against Omabook's own marks (0.8.0)."""
-    book = bench.epub("Real", PICKS)
-    done = bench.ok("markSection", book, 0)
-    assert done["kept"] == done["found"] > 0, done
-    step("Omabook keeps every mark of a section")
+    with open(os.path.join(bench.plugin, "main.js"), "a") as file:
+        file.write("\nfunction realMarks(id, section) { return omabook.marks.list(id, section); }\n")
+    book = bench.epub("Real", PICKS + [MARKUP])
+    for section in range(len(PICKS) + 1):
+        done = bench.ok("markSection", book, section)
+        marks = listed(bench, book, section)
+        assert done["kept"] == done["found"] == len(marks) > 0, (done, marks)
+        # Each mark stands where it was found, and (but for words said alike twice) nowhere else.
+        text = bench.omabook("text", book, "--section", section).stdout
+        measures = bench.ok("measures", text)
+        placed = sum(one["places"] for one in marks)
+        assert all(one["places"] >= 1 for one in marks) and placed == len(measures), (section, measures, marks)
+    first = listed(bench, book, 0)
+    assert [one["places"] for one in first] == [1] * len(first), first
+    weight = [one for one in first if one["text"] == "ten pounds"]
+    assert len(weight) == 1 and "fish" in weight[0]["before"], weight
+    step("Omabook places every mark of a section on its own words, told apart by their neighbours")
+
+    last = len(PICKS)
+    bench.ok("changeSettings", {"kinds": ["distance"]})
+    assert listed(bench, book, 0) == [] and listed(bench, book, last) == []
+    bench.ok("markSection", book, last)
+    assert {one["text"].lower() for one in listed(bench, book, last)} == {"two or three miles", "ten miles", "twelve-mile"}
+    bench.ok("changeSettings", {"kinds": ["length", "distance", "area", "volume", "weight", "temperature"]})
+    bench.run("event:page.turned", {"id": book, "section": 0, "sections": last + 1})
+    assert listed(bench, book, 0) and listed(bench, book, 1) and not listed(bench, book, 2)
+    assert bench.ok("setBook", book, False) is False
+    assert listed(bench, book, 0) == [] and listed(bench, book, 1) == []
+    assert bench.ok("setBook", book, True) is True
+    step("with Omabook's own marks, a page turned marks, a settings change and the book's switch clear them")
