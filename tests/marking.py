@@ -129,7 +129,7 @@ def check(bench, step):
 
 def real(bench, step):
     """Against Omabook's own marks (0.8.0)."""
-    book = bench.epub("Picks", PICKS)
+    book = bench.epub("Real", PICKS)
     done = bench.ok("markSection", book, 0)
     assert done["kept"] == done["found"] > 0, done
     step("Omabook keeps every mark of a section")
