@@ -1979,5 +1979,111 @@
     "about 4 °C"
    ]
   ]
+ },
+ {
+  "name": "leaves alone: feet of verse",
+  "run": "measures",
+  "arguments": [
+   "The sonnet has fourteen lines of five feet each."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: a hexameter",
+  "run": "measures",
+  "arguments": [
+   "A hexameter is a line of six feet."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: feet of a verse",
+  "run": "measures",
+  "arguments": [
+   "Each verse has four feet."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: a centipede's feet",
+  "run": "measures",
+  "arguments": [
+   "A centipede does not have a hundred feet."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: horse and foot",
+  "run": "measures",
+  "arguments": [
+   "They numbered 500 horse and 2,000 foot."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: ten-league boots",
+  "run": "measures",
+  "arguments": [
+   "He wore ten-league boots."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: degrees risen by",
+  "run": "measures",
+  "arguments": [
+   "It rose by 30 °F in an hour."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: degrees dropped",
+  "run": "measures",
+  "arguments": [
+   "The temperature dropped 20 degrees Fahrenheit overnight."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: a difference of degrees",
+  "run": "measures",
+  "arguments": [
+   "There is a difference of 9 °F between them."
+  ],
+  "expect": []
+ },
+ {
+  "name": "leaves alone: degrees colder",
+  "run": "measures",
+  "arguments": [
+   "It is 20 degrees Fahrenheit colder there."
+  ],
+  "expect": []
+ },
+ {
+  "name": "fell to a temperature",
+  "run": "measures",
+  "arguments": [
+   "The mercury fell to 20 degrees Fahrenheit."
+  ],
+  "expect": [
+   [
+    "20 degrees Fahrenheit",
+    "about -7 °C"
+   ]
+  ]
+ },
+ {
+  "name": "a temperature of",
+  "run": "measures",
+  "arguments": [
+   "Keep it at a temperature of 212 °F."
+  ],
+  "expect": [
+   [
+    "212 °F",
+    "100 °C"
+   ]
+  ]
  }
 ]

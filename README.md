@@ -51,6 +51,7 @@ settle it, nothing is marked.
 - Bodies and things: "on her own two feet", "a stone wall", "five stone steps", "lightning rods".
 - Names and titles: "Rod", "Scotland Yard", "Nine Mile Road", "Twenty Thousand Leagues". A phrase whose unit
   has a capital is never marked.
+- Changes of temperature ("rose by 30 °F"), the feet of verse, "horse and foot".
 - Vague or no counts: "miles ahead", "a few hundred yards", "in the yard", "a pint" on its own.
 - Anything already metric, degrees that don't say Fahrenheit, and "5 in" for inches (only "5 ft 2 in").
 
